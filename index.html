@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto Web Básico</title>
+
+  <!-- Enlace correcto a CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <main class="card">
+    <!-- Encabezado (header) -->
+    <header class="header">
+      <h1>Mini App: Catálogo de Cursos</h1>
+      <p class="muted">Cargando datos localmente (simulados) y renderizando en pantalla.</p>
+    </header>
+
+    <!-- Buscador + Botones -->
+    <section class="controls" aria-label="Controles del catálogo">
+      <input
+        id="buscador"
+        type="text"
+        placeholder="Buscar por nombre o categoría..."
+        autocomplete="off"
+      />
+      <button id="btnCargar" type="button">Cargar datos</button>
+      <button id="btnLimpiar" type="button" class="secondary">Limpiar</button>
+    </section>
+
+    <p id="estado" class="estado">Estado: Sin cargar</p>
+
+    <!-- KPIs -->
+    <section class="kpi" aria-label="Indicadores">
+      <div class="kpiBox">
+        <span class="kpiTitle">Total</span>
+        <span id="kpiTotal" class="kpiValue">0</span>
+      </div>
+      <div class="kpiBox">
+        <span class="kpiTitle">Filtrados</span>
+        <span id="kpiFiltrados" class="kpiValue">0</span>
+      </div>
+    </section>
+
+    <!-- Grid de tarjetas -->
+    <section id="contenedor" class="grid" aria-label="Listado de cursos"></section>
+  </main>
+
+  <!-- Enlace correcto a JS -->
+  <script src="./js/var.js"></script>
+</body>
+</html>
